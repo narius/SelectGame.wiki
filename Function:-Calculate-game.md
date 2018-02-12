@@ -1,0 +1,1 @@
+All users rates game. A user doesn't wants to play games that has a rating of 0-2. A unrated game is rated based on average rating for similar games (same category). If a game has many categories the avarage is calculated from all categories.
