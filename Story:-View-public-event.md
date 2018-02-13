@@ -1,3 +1,3 @@
-The user wants to view all public events on a map.
-
-The user should be able to click on a event and get more information about it.
+- The user wants to view all public events on a map.
+- The user should be able to click on a event and get more information about it.
+- The user should see them self on the map
