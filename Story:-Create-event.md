@@ -8,3 +8,4 @@ A user that haven't accepted an invitation should be shown as "pending". Invited
 
 # Issues that is needed for this story
 [Create model_event](https://github.com/narius/SelectGame/issues/5)
+[View create event](https://github.com/narius/SelectGame/issues/9)
