@@ -1,0 +1,2 @@
+- A user wants to befriend other users
+- A user wants to view a list of all it's friends.
