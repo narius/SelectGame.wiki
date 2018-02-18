@@ -1,0 +1,1 @@
+A user wants to search friends based on games they like, their location, game categories they like. And people they know.
