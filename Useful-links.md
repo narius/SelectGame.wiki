@@ -2,3 +2,4 @@
 - https://docs.djangoproject.com/en/2.0/ref/templates/language/
 - https://github.com/pinax/pinax-notifications
 - https://developers.google.com/maps/documentation/javascript/geocoding
+- https://getbootstrap.com/docs/4.0/components/modal/#varying-modal-content
