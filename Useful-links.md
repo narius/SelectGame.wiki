@@ -6,3 +6,4 @@
 - https://docs.djangoproject.com/en/2.0/ref/contrib/admin/admindocs/
 - https://getbootstrap.com/docs/3.3/components/
 - https://docs.djangoproject.com/en/2.0/ref/templates/builtins/#std:templatefilter-date
+- https://github.com/Miserlou/django-knockout-modeler 
